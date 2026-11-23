@@ -196,6 +196,7 @@ Pelecaniformes,Threskiornithidae,Black-faced Spoonbill,Platalea minor,
 
 Accipitriformes,Pandionidae,Osprey,Pandion haliaetus,
 
+Accipitriformes,Accipitridae,Black-winged Kite,Elanus caeruleus,
 Accipitriformes,Accipitridae,Crested Honey Buzzard,Pernis ptilorhynchus,Oriental Honey Buzzard
 Accipitriformes,Accipitridae,Crested Serpent Eagle,Spilornis cheela,
 Accipitriformes,Accipitridae,Booted Eagle,Hieraaetus pennatus,
@@ -425,12 +426,14 @@ Passeriformes,Muscicapidae,Hainan Blue Flycatcher,Cyornis hainanus,
 Passeriformes,Muscicapidae,European Robin,Erithacus rubecula,
 Passeriformes,Muscicapidae,Common Nightingale,Luscinia megarhynchos,
 Passeriformes,Muscicapidae,Chinese Whistling Thrush,Myophonus caeruleus,Blue Whistling Thrush
+Passeriformes,Muscicapidae,Red-flanked Bluetail,Tarsiger cyanurus,
 Passeriformes,Muscicapidae,Yellow-rumped Flycatcher,Ficedula zanthopygia,
 Passeriformes,Muscicapidae,Taiga Flycatcher,Ficedula albicilla,Red-throated Flycatcher
 Passeriformes,Muscicapidae,European Pied Flycatcher,Ficedula hypoleuca,
 Passeriformes,Muscicapidae,Moussier's Redstart,Phoenicurus moussieri,
 Passeriformes,Muscicapidae,Common Redstart,Phoenicurus phoenicurus,
 Passeriformes,Muscicapidae,Black Redstart,Phoenicurus ochruros,
+Passeriformes,Muscicapidae,Daurian Redstart,Phoenicurus auroreus,
 Passeriformes,Muscicapidae,Blue Rock Thrush,Monticola solitarius,
 Passeriformes,Muscicapidae,European Stonechat,Saxicola rubicola,
 Passeriformes,Muscicapidae,Amur Stonechat,Saxicola stejnegeri,Stejneger's Stonechat
@@ -493,3 +496,5 @@ Passeriformes,Emberizidae,House Bunting,Fringillaria sahari,
 Passeriformes,Emberizidae,Reed Bunting,Schoeniclus schoeniclus,
 Passeriformes,Emberizidae,Yellow-breasted Bunting,Schoeniclus aureolus,
 Passeriformes,Emberizidae,Little Bunting,Schoeniclus pusillus,
+Passeriformes,Emberizidae,Rustic Bunting,Schoeniclus rusticus,
+Passeriformes,Emberizidae,Yellow-browed Bunting,Schoeniclus chrysophrys,
