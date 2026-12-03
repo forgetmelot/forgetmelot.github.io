@@ -86,6 +86,8 @@ document.addEventListener('DOMContentLoaded', function () {
     Pandionidae: 'osprey',
     Sulidae: 'boobies and gannets',
     Vireonidae: 'shrike-babblers, erpornis, and vireos',
+    Remizidae: 'penduline tits',
+    Rostratulidae: 'painted-snipes',
   };
 
   var ORDER_SUBTEXTS = {

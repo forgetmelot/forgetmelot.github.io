@@ -69,7 +69,8 @@ Apodiformes,Apodidae,Pacific Swift,Apus pacificus,
 Apodiformes,Apodidae,Little Swift,Apus affinis,House Swift
 
 Gruiformes,Gruidae,Common Crane,Grus grus,
-Gruiformes,Rallidae,Water Rail,Rallus aquaticus,
+Gruiformes,Rallidae,Water Rail,Rallus aquaticus,Western Water Rail
+Gruiformes,Rallidae,Brown-cheeked Rail,Rallus indiucus,Eastern Water Rail
 Gruiformes,Rallidae,Eurasian Moorhen,Gallinula chloropus,Common Moorhen
 Gruiformes,Rallidae,Eurasian Coot,Fulica atra,
 Gruiformes,Rallidae,White-breasted Waterhen,Amaurornis phoenicurus,
@@ -90,6 +91,8 @@ Charadriiformes,Charadriidae,Tibetan Sand Plover,Anarhynchus atrifrons,
 Charadriiformes,Charadriidae,Greater Sand Plover,Anarhynchus leschenaultii,
 Charadriiformes,Charadriidae,Kentish Plover,Anarhynchus alexandrinus,
 
+Charadriiformes,Rostratulidae,Greater Painted-snipe,Rostratula benghalensis,
+
 Charadriiformes,Jacanidae,Pheasant-tailed Jacana,Hydrophasianus chirurgus,
 
 Charadriiformes,Scolopacidae,Eurasian Whimbrel,Numenius phaeopus,
@@ -109,6 +112,7 @@ Charadriiformes,Scolopacidae,Spotted Redshank,Tringa erythropus,
 Charadriiformes,Scolopacidae,Common Greenshank,Tringa nebularia,
 Charadriiformes,Scolopacidae,Ruddy Turnstone,Arenaria interpres,
 Charadriiformes,Scolopacidae,Broad-billed Sandpiper,Calidris falcinellus,
+Charadriiformes,Scolopacidae,Temminck's Stint,Calidris temminckii,
 Charadriiformes,Scolopacidae,Long-toed Stint,Calidris subminuta,
 Charadriiformes,Scolopacidae,Sanderling,Calidris alba,
 Charadriiformes,Scolopacidae,Dunlin,Calidris alpina,
@@ -165,6 +169,7 @@ Gaviiformes,Gaviidae,Red-throated Loon,Gavia stellata,Red-throated Diver
 Procellariiformes,Procellariidae,Northern Fulmar,Fulmarus glacialis,
 
 Ciconiiformes,Ciconiidae,White Stork,Ciconia ciconia,
+Ciconiiformes,Ciconiidae,Oriental Stork,Ciconia boyciana,
 
 Suliformes,Sulidae,Northern Gannet,Morus bassanus,
 Suliformes,Phalacrocoracidae,Great Cormorant,Phalacrocorax carbo,
@@ -199,6 +204,7 @@ Accipitriformes,Pandionidae,Osprey,Pandion haliaetus,
 Accipitriformes,Accipitridae,Black-winged Kite,Elanus caeruleus,
 Accipitriformes,Accipitridae,Crested Honey Buzzard,Pernis ptilorhynchus,Oriental Honey Buzzard
 Accipitriformes,Accipitridae,Crested Serpent Eagle,Spilornis cheela,
+Accipitriformes,Accipitridae,Greater Spotted Eagle,Clanga clanga,
 Accipitriformes,Accipitridae,Booted Eagle,Hieraaetus pennatus,
 Accipitriformes,Accipitridae,Crested Goshawk,Lophospiza trivirgata,
 Accipitriformes,Accipitridae,Besra,Tachyspiza virgata,
@@ -281,6 +287,7 @@ Passeriformes,Laniidae,Great Grey Shrike,Lanius excubitor,,Great Gray Shrike
 Passeriformes,Laniidae,Woodchat Shrike,Lanius senator,
 
 Passeriformes,Corvidae,Eurasian Jay,Garrulus glandarius,
+Passeriformes,Corvidae,Azure-winged Magpie,Cyanopica cyanus,
 Passeriformes,Corvidae,Red-billed Blue Magpie,Urocissa erythroryncha,
 Passeriformes,Corvidae,Grey Treepie,Dendrocitta formosae,,Gray Treepie
 Passeriformes,Corvidae,Maghreb Magpie,Pica mauritanica,
@@ -307,6 +314,8 @@ Passeriformes,Paridae,Eurasian Blue Tit,Cyanistes caeruleus,
 Passeriformes,Paridae,Great Tit,Parus major,
 Passeriformes,Paridae,Asian Tit,Parus cinereus,"Cinereous Tit, Japanese Tit"
 Passeriformes,Paridae,Yellow-cheeked Tit,Machlolophus spilonotus,
+
+Passeriformes,Remizidae,Chinese Penduline Tit,Remiz consobrinus,
 
 Passeriformes,Alaudidae,Greater Hoopoe-Lark,Alaemon alaudipes,
 Passeriformes,Alaudidae,Thick-billed Lark,Ramphocoris clotbey,
@@ -425,6 +434,7 @@ Passeriformes,Muscicapidae,Oriental Magpie-Robin,Copsychus saularis,
 Passeriformes,Muscicapidae,Hainan Blue Flycatcher,Cyornis hainanus,
 Passeriformes,Muscicapidae,European Robin,Erithacus rubecula,
 Passeriformes,Muscicapidae,Common Nightingale,Luscinia megarhynchos,
+Passeriformes,Muscicapidae,Bluethroat,Luscinia svecica,
 Passeriformes,Muscicapidae,Chinese Whistling Thrush,Myophonus caeruleus,Blue Whistling Thrush
 Passeriformes,Muscicapidae,Red-flanked Bluetail,Tarsiger cyanurus,
 Passeriformes,Muscicapidae,Yellow-rumped Flycatcher,Ficedula zanthopygia,
@@ -497,4 +507,5 @@ Passeriformes,Emberizidae,Reed Bunting,Schoeniclus schoeniclus,
 Passeriformes,Emberizidae,Yellow-breasted Bunting,Schoeniclus aureolus,
 Passeriformes,Emberizidae,Little Bunting,Schoeniclus pusillus,
 Passeriformes,Emberizidae,Rustic Bunting,Schoeniclus rusticus,
+Passeriformes,Emberizidae,Black-faced Bunting,Schoeniclus spodocephalus,
 Passeriformes,Emberizidae,Yellow-browed Bunting,Schoeniclus chrysophrys,
