@@ -36,7 +36,7 @@ Anseriformes,Anatidae,Common Merganser,Mergus merganser,Goosander
 Anseriformes,Anatidae,Red-breasted Merganser,Mergus serrator,
 
 Galliformes,Phasianidae,Rock Ptarmigan,Lagopus muta,
-Galliformes,Phasianidae,Ring-necked Pheasant,Phasianus colchicus,
+Galliformes,Phasianidae,Common Pheasant,Phasianus colchicus,Ring-necked Pheasant
 Galliformes,Phasianidae,Red-legged Partridge,Alectoris rufa,
 
 Columbiformes,Columbidae,Rock Pigeon,Columba livia,
@@ -48,7 +48,7 @@ Columbiformes,Columbidae,Eurasian Collared Dove,Streptopelia decaocto,
 Columbiformes,Columbidae,Red Collared Dove,Streptopelia tranquebarica,
 Columbiformes,Columbidae,Spotted Dove,Spilopelia chinensis,
 Columbiformes,Columbidae,Laughing Dove,Spilopelia senegalensis,
-Columbiformes,Columbidae,Asian Emerald Dove,Chalcophaps indica,Common Emerald Dove
+Columbiformes,Columbidae,Common Emerald Dove,Chalcophaps indica,Asian Emerald Dove
 
 Pterocliformes,Pteroclidae,Spotted Sandgrouse,Pterocles senegallus,
 Pterocliformes,Pteroclidae,Black-bellied Sandgrouse,Pterocles orientalis,
@@ -65,7 +65,7 @@ Caprimulgiformes,Caprimulgidae,Egyptian Nightjar,Caprimulgus aegyptius,
 
 Apodiformes,Apodidae,Common Swift,Apus apus,
 Apodiformes,Apodidae,Pallid Swift,Apus pallidus,
-Apodiformes,Apodidae,Pacific Swift,Apus pacificus,
+Apodiformes,Apodidae,Fork-tailed Swift,Apus pacificus,Pacific Swift
 Apodiformes,Apodidae,Little Swift,Apus affinis,House Swift
 
 Gruiformes,Gruidae,Common Crane,Grus grus,
@@ -250,7 +250,7 @@ Piciformes,Picidae,Levaillant's Woodpecker,Picus vaillantii,Levaillant's Green W
 Piciformes,Picidae,Eurasian Green Woodpecker,Picus viridis,
 
 
-Falconiformes,Falconidae,Eurasian Kestrel,Falco tinnunculus,Common Kestrel
+Falconiformes,Falconidae,Common Kestrel,Falco tinnunculus,Eurasian Kestrel
 Falconiformes,Falconidae,Eurasian Hobby,Falco subbuteo,
 Falconiformes,Falconidae,Peregrine Falcon,Falco peregrinus,
 
@@ -265,7 +265,7 @@ Passeriformes,Pittidae,Fairy Pitta,Pitta nympha,
 
 Passeriformes,Campephagidae,Grey-chinned Minivet,Pericrocotus solaris,,Gray-chinned Minivet
 Passeriformes,Campephagidae,Scarlet Minivet,Pericrocotus speciosus,
-Passeriformes,Campephagidae,Brown-rumped Minivet,Pericrocotus cantonensis,
+Passeriformes,Campephagidae,Swinhoe's Minivet,Pericrocotus cantonensis,Brown-rumped Minivet
 Passeriformes,Campephagidae,Black-winged Cuckooshrike,Lalage melaschistos,
 
 Passeriformes,Vireonidae,White-bellied Erpornis,Erpornis zantholeuca,
@@ -294,8 +294,8 @@ Passeriformes,Corvidae,Maghreb Magpie,Pica mauritanica,
 Passeriformes,Corvidae,Oriental Magpie,Pica serica,
 Passeriformes,Corvidae,Eurasian Magpie,Pica pica,
 Passeriformes,Corvidae,Red-billed Chough,Pyrrhocorax pyrrhocorax,
-Passeriformes,Corvidae,Yellow-billed Chough,Pyrrhocorax graculus,Alpine Chough
-Passeriformes,Corvidae,Eurasian Jackdaw,Coloeus monedula,
+Passeriformes,Corvidae,Alpine Chough,Pyrrhocorax graculus,Yellow-billed Chough
+Passeriformes,Corvidae,Western Jackdaw,Coloeus monedula,Eurasian Jackdaw
 Passeriformes,Corvidae,House Crow,Corvus splendens,
 Passeriformes,Corvidae,Rook,Corvus frugilegus,
 Passeriformes,Corvidae,Carrion Crow,Corvus corone,
@@ -303,7 +303,7 @@ Passeriformes,Corvidae,Hooded Crow,Corvus cornix,
 Passeriformes,Corvidae,Large-billed Crow,Corvus macrorhynchos,
 Passeriformes,Corvidae,Collared Crow,Corvus torquatus,
 Passeriformes,Corvidae,Brown-necked Raven,Corvus ruficollis,
-Passeriformes,Corvidae,Common Raven,Corvus corax,
+Passeriformes,Corvidae,Northern Raven,Corvus corax,Common Raven
 
 
 Passeriformes,Stenostiridae,Grey-headed Canary-flycatcher,Culicicapa ceylonensis,,Gray-headed Canary-flycatcher
@@ -312,7 +312,7 @@ Passeriformes,Paridae,Coal Tit,Periparus ater,
 Passeriformes,Paridae,Marsh Tit,Poecile palustris,
 Passeriformes,Paridae,Eurasian Blue Tit,Cyanistes caeruleus,
 Passeriformes,Paridae,Great Tit,Parus major,
-Passeriformes,Paridae,Asian Tit,Parus cinereus,"Cinereous Tit, Japanese Tit"
+Passeriformes,Paridae,Cinereous Tit,Parus cinereus,"Asian Tit, Japanese Tit"
 Passeriformes,Paridae,Yellow-cheeked Tit,Machlolophus spilonotus,
 
 Passeriformes,Remizidae,Chinese Penduline Tit,Remiz consobrinus,
@@ -376,7 +376,7 @@ Passeriformes,Sylviidae,Eurasian Blackcap,Sylvia atricapilla,
 Passeriformes,Sylviidae,Garden Warbler,Sylvia borin,
 Passeriformes,Sylviidae,African Desert Warbler,Curruca deserti,
 Passeriformes,Sylviidae,Sardinian Warbler,Curruca melanocephala,
-Passeriformes,Sylviidae,Greater Whitethroat,Curruca communis,
+Passeriformes,Sylviidae,Common Whitethroat,Curruca communis,Greater Whitethroat
 Passeriformes,Sylviidae,Dartford Warbler,Curruca undata,
 
 Passeriformes,Zosteropidae,Swinhoe's White-eye,Zosterops simplex,
@@ -407,7 +407,7 @@ Passeriformes,Troglodytidae,Eurasian Wren,Nannus troglodytes,
 Passeriformes,Cinclidae,White-throated Dipper,Cinclus cinclus,
 
 Passeriformes,Sturnidae,Asian Glossy Starling,Aplonis panayensis,
-Passeriformes,Sturnidae,European Starling,Sturnus vulgaris,
+Passeriformes,Sturnidae,Common Starling,Sturnus vulgaris,European Starling
 Passeriformes,Sturnidae,Spotless Starling,Sturnus unicolor,
 Passeriformes,Sturnidae,Black-collared Starling,Gracupica nigricollis,
 Passeriformes,Sturnidae,White-shouldered Starling,Sturnia sinensis,
@@ -421,7 +421,7 @@ Passeriformes,Turdidae,Mistle Thrush,Turdus viscivorus,
 Passeriformes,Turdidae,Song Thrush,Turdus philomelos,
 Passeriformes,Turdidae,Chinese Blackbird,Turdus mandarinus,
 Passeriformes,Turdidae,Redwing,Turdus iliacus,
-Passeriformes,Turdidae,Eurasian Blackbird,Turdus merula,
+Passeriformes,Turdidae,Common Blackbird,Turdus merula,Eurasian Blackbird
 Passeriformes,Turdidae,Fieldfare,Turdus pilaris,
 Passeriformes,Turdidae,Ring Ouzel,Turdus torquatus,
 
@@ -480,7 +480,7 @@ Passeriformes,Motacillidae,Meadow Pipit,Anthus pratensis,
 Passeriformes,Motacillidae,Tree Pipit,Anthus trivialis,
 Passeriformes,Motacillidae,Olive-backed Pipit,Anthus hodgsoni,
 Passeriformes,Motacillidae,Red-throated Pipit,Anthus cervinus,
-Passeriformes,Motacillidae,Rock Pipit,Anthus petrosus,
+Passeriformes,Motacillidae,European Rock Pipit,Anthus petrosus,
 Passeriformes,Motacillidae,Siberian Pipit,Anthus japonicus,
 
 Passeriformes,Fringillidae,Common Chaffinch,Fringilla coelebs,
@@ -488,9 +488,9 @@ Passeriformes,Fringillidae,African Chaffinch,Fringilla spodiogenys,
 Passeriformes,Fringillidae,Hawfinch,Coccothraustes coccothraustes,
 Passeriformes,Fringillidae,European Greenfinch,Chloris chloris,
 Passeriformes,Fringillidae,Yellow-fronted Canary,Crithagra mozambica,
-Passeriformes,Fringillidae,Eurasian Linnet,Linaria cannabina,
+Passeriformes,Fringillidae,Common Linnet,Linaria cannabina,Eurasian Linnet
 Passeriformes,Fringillidae,Redpoll,Acanthis flammea,
-Passeriformes,Fringillidae,Red Crossbill,Loxia curvirostra,
+Passeriformes,Fringillidae,Red Crossbill,Loxia curvirostra,Common Crossbill
 Passeriformes,Fringillidae,European Goldfinch,Carduelis carduelis,
 Passeriformes,Fringillidae,European Serin,Serinus serinus,
 Passeriformes,Fringillidae,Eurasian Siskin,Spinus spinus,
@@ -503,7 +503,7 @@ Passeriformes,Emberizidae,Chestnut-eared Bunting,Emberiza fucata,
 Passeriformes,Emberizidae,Rock Bunting,Emberiza cia,
 Passeriformes,Emberizidae,Yellowhammer,Emberiza citrinella,
 Passeriformes,Emberizidae,House Bunting,Fringillaria sahari,
-Passeriformes,Emberizidae,Reed Bunting,Schoeniclus schoeniclus,
+Passeriformes,Emberizidae,Common Reed Bunting,Schoeniclus schoeniclus,
 Passeriformes,Emberizidae,Yellow-breasted Bunting,Schoeniclus aureolus,
 Passeriformes,Emberizidae,Little Bunting,Schoeniclus pusillus,
 Passeriformes,Emberizidae,Rustic Bunting,Schoeniclus rusticus,

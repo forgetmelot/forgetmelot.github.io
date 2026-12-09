@@ -101,6 +101,51 @@ function getImageReferencesFromBirdPages() {
   return Array.from(imageNames).sort();
 }
 
+function getMissingLinksFromBirdPages() {
+  const missingLinks = [];
+  const linkPattern = /\bhref\s*=\s*(["'])(.*?)\1/gi;
+
+  fs.readdirSync(birdsDir)
+    .filter((fileName) => fileName.endsWith('.html') && fileName !== 'template.html')
+    .forEach((fileName) => {
+      const filePath = path.join(birdsDir, fileName);
+      const content = fs.readFileSync(filePath, 'utf8');
+      let match;
+
+      while ((match = linkPattern.exec(content)) !== null) {
+        const href = match[2].trim();
+        if (!href || href.startsWith('#') || /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(href)) {
+          continue;
+        }
+
+        const target = href.split(/[?#]/, 1)[0];
+        if (!target) continue;
+
+        const encodedTarget = target.replace(/&amp;/g, '&');
+        let decodedTarget;
+        try {
+          decodedTarget = decodeURIComponent(encodedTarget);
+        } catch (error) {
+          if (!(error instanceof URIError)) throw error;
+          decodedTarget = encodedTarget;
+        }
+
+        const targetPath = target.startsWith('/')
+          ? path.join(projectRoot, decodedTarget.replace(/^\/+/, ''))
+          : path.resolve(path.dirname(filePath), decodedTarget);
+
+        if (!fs.existsSync(targetPath)) {
+          missingLinks.push({
+            fileName: path.relative(projectRoot, filePath),
+            href,
+          });
+        }
+      }
+    });
+
+  return missingLinks;
+}
+
 function getExistingImageNames() {
   return new Set(
     fs.readdirSync(path.join(projectRoot, 'images'))
@@ -177,6 +222,18 @@ function printMissingImages() {
 
   console.log('Missing bird images mentioned in current bird pages:');
   missingImages.forEach((fileName) => console.log(`- ${fileName}`));
+}
+
+function printMissingLinks() {
+  const missingLinks = getMissingLinksFromBirdPages();
+
+  if (!missingLinks.length) {
+    console.log('No missing links found in bird pages.');
+    return;
+  }
+
+  console.log('Missing links in bird pages:');
+  missingLinks.forEach(({ fileName, href }) => console.log(`- ${fileName}: ${href}`));
 }
 
 function getFamilySubtexts() {
@@ -410,6 +467,7 @@ function main() {
   const birds = parseCsv(csvText);
 
   printMissingImages();
+  printMissingLinks();
   printUnrenderedTags();
   printMissingOrderDescriptions(birds);
   printMissingFamilyDescriptions(birds);
